@@ -1,10 +1,10 @@
-# Filex v0.9 user manual
+# Filex v1.0 user manual
 
 [Download and verification](README.md#verify-your-download) · [Game backups](#game-backups) · [Mods](#mods) · [Troubleshooting](#troubleshooting)
 
 ## First launch
 
-1. Install the signed release from the [official release page](https://github.com/DoNoTcOdE-png/Filex/releases/tag/v0.9). If an installer blocks it, check the hash and the device policy. Never turn off security scanning to force an install.
+1. Install the signed release from the [official release page](https://github.com/DoNoTcOdE-png/Filex/releases/tag/v1.0). If an installer blocks it, check the hash and the device policy. Never turn off security scanning to force an install.
 2. Tap **Internal storage**. Android may open Settings to request file access. Grant it only if you want Filex to manage shared storage. Return to Filex to browse. A system folder picker may appear when connecting an individual folder.
 3. Open **Tools → Settings** or use the Settings button in the side pane. Choose your palette, motion and density. Reduce motion if transitions feel slow.
 4. Create a practice folder in Download. Put two subfolders inside it called Originals and Changes. Use copies of files you can afford to lose.

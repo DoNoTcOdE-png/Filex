@@ -2,7 +2,7 @@
 
 **Android file management for gamers and modders** · by Uthpal Acharjee
 
-[Download Filex v0.9](https://github.com/DoNoTcOdE-png/Filex/releases/download/v0.9/Filex-v0.9-release.apk) · [User manual](USER_MANUAL.md) · [Verify your download](#verify-your-download) · [Personal use license](LICENSE)
+[Download Filex v1.0](https://github.com/DoNoTcOdE-png/Filex/releases/download/v1.0/Filex-v1.0-release.apk) · [User manual](USER_MANUAL.md) · [Verify your download](#verify-your-download) · [Personal use license](LICENSE)
 
 Filex helps you answer three questions before installing a mod. Which files will change? Which mod wins when two packages include the same file? How do you get your original files back?
 
@@ -46,14 +46,14 @@ Download the signed APK from [Releases](https://github.com/DoNoTcOdE-png/Filex/r
 
 | Release detail | Value |
 | --- | --- |
-| Version | 0.9 (12) |
+| Version | 1.0 (13) |
 | Package | com.uthpal.filex |
 | Android | Minimum API 26 · Target API 36 |
 | APK signatures | V1, V2 and V3 |
-| APK SHA-256 | `9b685fc32da33078806c0c81789b58c465b35c4fd55f5f45443255c1bf5e9f1c` |
+| APK SHA-256 | `b559809eb76ceac8d2091209a7e68d417d7e433057284f4d2983f28a106ccbb2` |
 | Signing certificate SHA-256 | `94f8cf42b213c479ee139adaf1205dcc5513117d3acd2eb30d7451be842fbcc7` |
 
-On Windows, open PowerShell in the download folder and run `Get-FileHash .\Filex-v0.9-release.apk -Algorithm SHA256`. Compare the result with the APK hash above. If it differs, discard the file.
+On Windows, open PowerShell in the download folder and run `Get-FileHash .\Filex-v1.0-release.apk -Algorithm SHA256`. Compare the result with the APK hash above. If it differs, discard the file.
 
 ## Before editing game files
 
